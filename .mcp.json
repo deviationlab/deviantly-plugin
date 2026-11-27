@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deviantly": {
+      "type": "http",
+      "url": "https://mcp.deviantly.ai/mcp"
+    }
+  }
+}
